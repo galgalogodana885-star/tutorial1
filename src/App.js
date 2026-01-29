@@ -1,5 +1,4 @@
 import "./App.css";
-import logo from "./logo.svg";
 
 import Welcome from "./components/welcome";
 import MyProfile from "./components/profile";
